@@ -52,7 +52,7 @@ It's a Rails 8 JSON API and a React 19 + TypeScript SPA, shipped as a single Doc
 
 ## Running locally
 
-Prerequisites: Ruby 3.3.6, Node 22, pnpm 10.
+Prerequisites: Ruby 3.3.14, Node 22, pnpm 10.
 
 ```bash
 # Backend (http://localhost:3000)
